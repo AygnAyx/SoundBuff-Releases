@@ -12,6 +12,8 @@ Windows x64 ve .NET Framework 4.8 gerekir. İlk kullanımda SoundBuff.exe dosyas
 
 Güncellemek için devam eden kaydınızı kaydedin, sistem tepsisindeki SoundBuff menüsünden **Çıkış** seçeneğini kullanın ve eski EXE dosyasını indirdiğiniz sürümle değiştirin. Kullanıcı ayarları ayrı saklanır.
 
+[Kaynak kodu](https://github.com/AygnAyx/SoundBuff) · [Git geçmişi](https://github.com/AygnAyx/SoundBuff/commits/main/)
+
 ## Sistem gereksinimleri
 
 - Windows x64, .NET Framework 4.8
